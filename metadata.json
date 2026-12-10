@@ -1,0 +1,6 @@
+{
+  "name": "HRQueryBot",
+  "description": "Intelligent HR policy assistant powered by Gemini Retrieval-Augmented Generation (RAG) and PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
